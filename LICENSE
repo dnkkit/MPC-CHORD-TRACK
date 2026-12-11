@@ -1,0 +1,29 @@
+MPC CHORD TRACK Free Distribution License 1.0
+License identifier: LicenseRef-MPC-Chord-Track-Free-Distribution-1.0
+
+This license covers the original MPC CHORD TRACK plugin, its source code and
+its original assets. You may use the plugin for any purpose, including paid
+performances, studio work and commercial recordings. This license imposes no
+conditions on the music, MIDI performances or recordings you create with it.
+
+You may study, copy and modify the plugin. You may redistribute the plugin,
+its source, or a modified version only if all of the following are true:
+
+1. Distribution is free of charge and noncommercial. Do not sell or rent
+   copies, charge for access, or supply copies as part of a paid product,
+   subscription, service, hardware bundle or other commercial offering.
+   This applies to source code, compiled plugins and modified versions.
+2. With every distributed version, provide the complete corresponding source
+   code, including your changes and the scripts needed to build that version.
+   Include the source with the copy or provide a working public link to that
+   exact source, freely accessible for as long as you distribute the version.
+3. Keep this license and the existing copyright and third-party notices.
+   Distribute your modifications under these same terms and identify them as
+   modified versions.
+
+Third-party components retain their own licenses. In particular, see
+LICENSE-SDK.txt for the Akai SDK and fonts/OFL.txt (LICENSE-Font.txt in the
+installation package) for Titillium Web. This license applies only to rights
+the authors of MPC CHORD TRACK can grant.
+
+The plugin is provided as is, without warranty, to the extent permitted by law.
