@@ -56,9 +56,13 @@ INSTALLATION
    Power the MPC all the way off, then turn it back on.
 
 3. In ARRANGE, add MPC CHORD TRACK 2 to any empty Plugin track in a
-   test project. On that track, select CT PREVIEW as the input and
-   choose your instrument track under SEND TO. Open the plugin and
-   create two adjoining chords in consecutive bars.
+   test project. Set all three options on that same Plugin track.
+
+   MIDI Input    CT PREVIEW
+   Monitor       In
+   SEND TO       The instrument track you want to hear
+
+   Open the plugin and create two adjoining chords in consecutive bars.
 
 4. Select both chords and press the encoder. While they are playing,
    press PLAY at the start of a bar. The phrase should restart in sync
@@ -79,10 +83,8 @@ SELECT shows how to select adjoining blocks, adjust the group with the
 encoder and clear it by tapping inside the group. The middle panel
 shows how to start PRELISTEN and how to stop it from any page.
 
-PLAYING shows one bar of 4/4. In this example, A covers beats 1 and 2,
-and B covers beats 3 and 4. With LINK A-B on, both halves use the same
-pattern. Turn it off to choose different patterns. SWOP A-B exchanges
-the two patterns.
+The PLAYING panel shows how A and B share a bar. The colors follow
+the patterns as they change places. The letters stay in place.
 
 PLAYING A DRAFT ALONG WITH THE MPC
 
@@ -250,6 +252,23 @@ encoder with TOP 500 or ALL active to assign a pattern. One click
 counterclockwise from ---- assigns pattern 0. This retriggers long
 notes at bar lines. Switching to A/B turns on LINK A-B. Both parts
 occupy beats within the same bar.
+
+PRYONIX RHYTHM ENGINE
+
+To try a call and response, select a section on PLAYING and tap A.
+LINK A-B starts on. Tap ALL and turn the encoder to choose a pattern
+for both parts of the bar. Turn LINK A-B off, tap B and choose a
+different pattern. Try a sparse rhythm in A and short, quick notes
+in B. Tap SWOP A-B to hear the quick notes first. The patterns trade
+places. Each part keeps its playing style.
+
+To hear the rhythm with different voicings, start PRELISTEN on PLAYING.
+Switch to VOICINGS and select a group of chords. Choose a lead note
+and octave under VOICE LEADING. The running pattern follows the new
+voicings. Tap the active choice again to restore the previous voicings.
+Return to PLAYING and press the encoder to stop the preview.
+
+DYNAMICS AND PATTERN FILTERS
 
 Three dynamics fields sit below BAR and A/B. Select one or more
 sections and tap a number to cycle through its values. VELOCITY sets

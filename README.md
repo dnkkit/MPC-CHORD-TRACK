@@ -4,9 +4,9 @@
 
 ## Your chords. A new groove with every turn.
 
-**Turn your chord progression into a playable instrument.** Start with a few chords on a piano. Choose **BASS & REPLY** and hear the right hand answer the bass. Switch to a synth and let those same chords drive a pulsing arpeggio.
+**MPC CHORD TRACK 2 turns your chord progression into a playable instrument.** Play C, Em and Am on a piano. Choose **BASS & REPLY** and hear the right hand answer the bass. Switch to a synth and choose **ARPEGGIO** to turn those same chords into a pulsing sequence.
 
-The magic is in the encoder. With your song playing, press it to bring the selected phrase in on the next downbeat. Tap **ALL** and turn the encoder to try a different rhythm. Change a chord, move the top voice or try another sound while your drums, bass and vocals keep playing.
+The magic is in the encoder. While your song plays, select a phrase on **PLAYING** and press the encoder. Your part comes in on the next downbeat. Tap **ALL** and turn the encoder to try different rhythms against the drums, bass and vocals.
 
 [Installation](#installation) • [User guide](README.txt) • [Technical notes](DIRECT.md)
 
@@ -14,13 +14,23 @@ The magic is in the encoder. With your song playing, press it to bring the selec
 
 ![CHORDS editor showing a progression](CHORDS.png)
 
+## Pryonix Rhythm Engine
+
+**Build a groove inside the bar.** On **PLAYING**, select the sections under your chords. Tap **A**. With **LINK A-B** on, the same pattern plays in both parts of the bar. Tap **ALL** and turn the encoder to find a sparse rhythm.
+
+![The same long-short-long figure repeats with LINK A-B on. With the link off, B plays short notes. SWOP A-B moves those short notes to A.](RHYTHM.svg)
+
+**Make B answer A.** Turn **LINK A-B** off. Tap **B** and choose a pattern with short, quick notes. Tap **SWOP A-B** to put those notes at the start of the bar and leave more space for the vocal at the end. Only the patterns trade places. Each part keeps its playing style.
+
+**Keep the rhythm and change the voicing.** Press the encoder on **PLAYING** to start PRELISTEN. While the groove repeats, switch to **VOICINGS** and select the chords. Choose a top note and octave under **VOICE LEADING**. Listen to how the upper notes move from C to Em to Am. Tap the same choice again to hear your original voicings.
+
 ## Your chord progression has its own loop
 
 **When the MPC loop starts over, your chords keep going.** A short drum loop can carry an entire verse. A short piano phrase can repeat over a longer vocal take. Both stay in time.
 
-Leave the plugin track empty in GRID. Loop any part of your song on the MPC and press **PLAY**. On **PLAYING**, select the phrase you want to hear and press the encoder. PRELISTEN starts at the beginning of your selection on the next downbeat.
+Leave the plugin track empty in GRID. Loop any part of your song on the MPC and press **PLAY**. On **PLAYING**, select a phrase and press the encoder. PRELISTEN starts from the beginning of your selection on the next downbeat.
 
-Try the same phrase under the verse and the chorus. Change the rhythm or the voicing as you listen. When the part feels right, stop the transport and tap **WRITE TO TRACK**. The notes go to the positions you chose in the editor, wherever you auditioned them.
+Try the same phrase under the verse and the chorus. When it feels right, stop the transport and tap **WRITE TO TRACK**. The notes go to the positions you chose in the editor, wherever you auditioned them.
 
 ## Installation
 
@@ -32,7 +42,7 @@ Try the same phrase under the verse and the chorus. Change the rhythm or the voi
    | `PryonixCTDirect` | `User/MPC Documents/Devices/` |
 
 2. In **Preferences > Enhancements**, turn on **Enable Enhancements**, **External Plugin Support** and **Unverified Controller Scripts**. Power the MPC off and back on.
-3. In **ARRANGE**, load **MPC CHORD TRACK 2** on a Plugin track. Choose **CT PREVIEW** as its MIDI input. Set **SEND TO** on that same track to the instrument you want to hear.
+3. In **ARRANGE**, load **MPC CHORD TRACK 2** on a Plugin track. On that same track, choose **CT PREVIEW** as the MIDI input and set **Monitor** to **In**. Under **SEND TO**, select the instrument track you want to hear.
 
 The plugin sends MIDI. Your instrument supplies the sound. Reserve `User/Pryonix CT` for the plugin. It permanently clears the contents of this working folder.
 
@@ -44,9 +54,9 @@ The plugin sends MIDI. Your instrument supplies the sound. Reserve `User/Pryonix
 
 ![VOICINGS editor showing the lead note and octave choices](VOICINGS.png)
 
-**PLAYING** • Turn the encoder to audition rhythms in the current time signature. Switch playing styles to hear how the same rhythm changes with a different piano or synth part. Filter by the number of attacks in a bar, adjust dynamics, or split the bar into A and B. Switch off **LINK A-B** to give the two parts different rhythms. **SWOP A-B** exchanges them.
+**PLAYING** • Select sections in the lower lane. Use **BAR** for a whole-bar pattern or [combine A and B](#pryonix-rhythm-engine). Filter by the number of attacks, choose a playing style and adjust the dynamics.
 
-![PLAYING editor with a selected verse, pattern controls and the attack range](PLAYING.png)
+![PLAYING editor with the bridge selected, pattern controls and attack range](PLAYING.png)
 
 ## Listen and edit
 

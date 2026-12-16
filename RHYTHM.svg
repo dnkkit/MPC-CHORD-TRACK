@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title description">
+  <title id="title">Build a rhythm inside the bar</title>
+  <desc id="description">With LINK A-B on, both halves repeat a long, short, long figure. With the link off, choose short notes for B. SWOP A-B moves the short notes to A and the original figure to B.</desc>
+  <rect width="1200" height="244" fill="#fff3d4"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="middle" fill="#202c34">
+    <g font-size="29">
+      <text x="210" y="51">LINK A-B ON</text>
+      <text x="600" y="51">LINK A-B OFF</text>
+      <text x="990" y="51">SWOP A-B</text>
+    </g>
+    <g stroke="#202c34" stroke-width="4" fill="#ffae00">
+      <rect x="34" y="77" width="352" height="131"/>
+      <path d="M210 77v131"/>
+      <rect x="424" y="77" width="176" height="131"/>
+      <rect x="600" y="77" width="176" height="131" fill="#90d3d4"/>
+      <rect x="814" y="77" width="176" height="131" fill="#90d3d4"/>
+      <rect x="990" y="77" width="176" height="131"/>
+    </g>
+    <g font-size="34">
+      <text x="122" y="126">A</text>
+      <text x="298" y="126">A</text>
+      <text x="512" y="126">A</text>
+      <text x="688" y="126">B</text>
+      <text x="902" y="126">A</text>
+      <text x="1078" y="126">B</text>
+    </g>
+    <g fill="none" stroke="#202c34" stroke-linecap="round" stroke-width="14">
+      <path d="M61 164h40m21 0h0m21 0h40 M237 164h40m21 0h0m21 0h40"/>
+      <path d="M451 164h40m21 0h0m21 0h40 M1017 164h40m21 0h0m21 0h40"/>
+    </g>
+    <g>
+      <circle cx="122" cy="164" r="7"/><circle cx="298" cy="164" r="7"/>
+      <circle cx="512" cy="164" r="7"/><circle cx="1078" cy="164" r="7"/>
+      <circle cx="628" cy="164" r="7"/><circle cx="668" cy="164" r="7"/>
+      <circle cx="708" cy="164" r="7"/><circle cx="748" cy="164" r="7"/>
+      <circle cx="842" cy="164" r="7"/><circle cx="882" cy="164" r="7"/>
+      <circle cx="922" cy="164" r="7"/><circle cx="962" cy="164" r="7"/>
+    </g>
+  </g>
+</svg>
