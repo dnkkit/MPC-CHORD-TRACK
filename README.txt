@@ -21,7 +21,7 @@ losing your draft, your selection or a preview started with the encoder.
 
 UPGRADING
 
-- You can keep MPC CHORD TRACK 1.1.0. It has its own folder,
+- You can keep the original MPC CHORD TRACK. It has its own folder,
   Pryonix - VST - MPC CHORD TRACK, and its own plugin ID, PyKy.
 - If you have an earlier build named MPC CHORD TRACK 2.0, move the
   folder Pryonix - VST - MPC CHORD TRACK 2.0 out of VST2 Plugins.

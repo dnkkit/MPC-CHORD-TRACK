@@ -6,7 +6,7 @@ Select **MPC CHORD TRACK 2** in the MPC plugin list. The installation folder is 
 
 ## Installation and upgrades
 
-Before installing, move any existing `Pryonix - VST - CT PATTERN` or `Pryonix - VST - MPC CHORD TRACK 2.0` folders out of `VST2 Plugins`. Both builds share the plugin ID `PyPt` with this release. Version 1.1.0 can stay installed. It has its own folder and ID, `PyKy`.
+Before installing, move any existing `Pryonix - VST - CT PATTERN` or `Pryonix - VST - MPC CHORD TRACK 2.0` folders out of `VST2 Plugins`. Both builds share the plugin ID `PyPt` with this release. The original MPC CHORD TRACK can stay installed. It has its own folder and ID, `PyKy`.
 
 For a new installation or an upgrade from CT PATTERN, copy both folders from the archive. Install the controller in `User/MPC Documents/Devices/PryonixCTDirect`. If you already have the previous 2.0.0 build listed as MPC CHORD TRACK 2.0, you only need to install the plugin folder. The controller is unchanged. See `README.txt` for step-by-step instructions.
 

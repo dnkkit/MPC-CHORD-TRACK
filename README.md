@@ -2,23 +2,32 @@
 
 **Pryonix • 2.0.0 • Standalone MPC XL and MPC Live III • MPC OS 3.11**
 
-Write a chord progression on the touchscreen, choose how the notes sit under your fingers, and try different rhythms while your song plays. Keep the chords in the plugin until you want the notes in GRID.
+## One progression. Thousands of ways to play it.
 
-[**Download MPC CHORD TRACK 2.0.0**](https://github.com/dnkkit/MPC-CHORD-TRACK/releases/download/v2.0.0/MPC-CHORD-TRACK-2.0.0-XL-LiveIII.zip) • [Installation](#installation) • [User guide](README.txt) • [Release notes](https://github.com/dnkkit/MPC-CHORD-TRACK/releases/tag/v2.0.0)
+**MPC CHORD TRACK 2 turns your chord progression into a playable instrument.** Start with C, Em and Am on a piano. Choose **BASS & REPLY** and hear the right hand answer the bass. Switch to a synth and let those same three chords drive a pulsing arpeggio.
+
+The magic is in the encoder. With the MPC playing, press it to bring the part in on the next downbeat. Tap **TOP 500** and turn it to try a different rhythm while your drums, bass and vocals keep playing. You can change a chord, move the top voice or try another sound before you write a single note to GRID.
+
+[Installation](#installation) • [User guide](README.txt) • [Technical notes](DIRECT.md)
+
+**MPC CHORD TRACK 2.0.0 is awaiting release.** The source archive is for developers. The installer will appear in [Releases](https://github.com/dnkkit/MPC-CHORD-TRACK/releases) when available.
 
 ![CHORDS editor with an eight-bar progression](CHORDS.png)
 
-## Try a verse over any part of your song
+## Try 16 bars of chords over an 8-bar loop
 
-Leave the plugin track empty in GRID. Write a 16-bar verse in the editor and loop eight bars of your song on the MPC. Select the verse and press the encoder during PLAY. The phrase starts on the next downbeat. When the MPC loop returns to bar 1, the phrase continues into bar 9.
+1. Leave the plugin track empty in GRID. Loop eight bars of your song on the MPC and press PLAY.
+2. Write 16 bars of chords in the editor. On **PLAYING**, tap the first two sections and turn the encoder to extend the selection to the end. Press the encoder to start PRELISTEN.
+3. Listen as the MPC loop comes back around. Your drums start again at bar 1, but the chords carry on into **bar 9**.
+4. Tap **TOP 500** or **ALL** and turn the encoder. Try a sparse piano part under the vocal, then switch to **ARPEGGIO** and hear the same harmony as a sequence.
 
-Move the MPC loop to another part of the song and try the same chords there. You can change the instrument, edit a voicing or turn the encoder to try another pattern while you listen.
+Move the MPC loop to the chorus and try the same phrase there. When you hear the part you want, stop the transport and use **WRITE TO TRACK**.
 
 **WRITE TO TRACK uses the bar numbers in the editor.** A chord at bar 32 goes to bar 32, wherever you auditioned it.
 
 ## Installation
 
-1. Download the [installation ZIP](https://github.com/dnkkit/MPC-CHORD-TRACK/releases/download/v2.0.0/MPC-CHORD-TRACK-2.0.0-XL-LiveIII.zip) and unzip it. Copy both folders to the internal **User** drive at the paths below.
+1. Unzip `MPC-CHORD-TRACK-2.0.0-XL-LiveIII.zip`. Copy both folders to the internal **User** drive at the paths below.
 
    | Folder | Destination |
    | --- | --- |
@@ -66,6 +75,6 @@ Tap **?** on any editor page to open this diagram. Tap the diagram to go back.
 
 ## Existing projects and source code
 
-Version 2 installs alongside [version 1.1.0](https://github.com/dnkkit/MPC-CHORD-TRACK/releases/tag/v1.1.0). Keep the original plugin installed for its projects and presets. Version 2 uses a separate plugin ID and does not import version 1 presets.
+Keep the original plugin installed if you use it in existing projects. Version 2 has a separate plugin ID and cannot load presets from version 1.
 
 [Source code for 2.0.0](MPC-CHORD-TRACK-2.0.0-Source.zip) • [Technical notes](DIRECT.md) • [License](LICENSE)
