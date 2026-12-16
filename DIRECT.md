@@ -41,7 +41,7 @@ The CT5 v2 format stores the draft and a separate reference copy of the last suc
 
 Unless you start PRELISTEN with the encoder, MPC plays only GRID. When both are running, GRID remains audible. Previewing a selection neither reads nor clears the track.
 
-The plugin uses the VST bar start position to locate the downbeat. If the host omits that value, the plugin calculates the downbeat from the position in quarter notes and the time signature. It then counts elapsed quarter notes across MPC loop boundaries. For example, when a 16-bar selection plays over an eight-bar MPC loop, bars 9 through 16 of the selection play during the second pass of the MPC loop.
+The plugin uses the VST bar start position to locate the downbeat. If the host omits that value, the plugin calculates the downbeat from the position in quarter notes and the time signature. It then counts elapsed quarter notes across MPC loop boundaries. PRELISTEN repeats at the end of the selected phrase, independently of the MPC loop length.
 
 The CT PREVIEW port thread sends the MIDI events. Start accuracy depends on how often MPC updates its position and on MIDI latency.
 
@@ -88,7 +88,7 @@ The Mac test host covers restoring a part from plugin state, writing without a p
 
 The VST test covers six encoder start cases, one block and one group on each of the three editor pages. Each case checks switching to MAIN, the timing of subsequent MIDI notes, returning to the editor and stopping playback with the encoder. Additional cases cover leaving the editor while holding a button, starting PLAY outside the editor, enabling processing twice without an intervening disable and suspending processing.
 
-The test host checks a synchronized start from STOP, waiting for the downbeat while the transport runs, changing a chord from another page, crossing a loop boundary and canceling a pending start. A separate test tracks MIDI for a 16-bar phrase over an eight-bar MPC loop and checks bar boundaries in 4/4, 3/4 and 6/8. Images match between STOP and PLAY in ten editor states and on HELP.
+The test host checks a synchronized start from STOP, waiting for the downbeat while the transport runs, changing a chord from another page, crossing a loop boundary and canceling a pending start. A separate test tracks MIDI for a phrase that spans multiple passes of a shorter MPC loop and checks bar boundaries in 4/4, 3/4 and 6/8. Images match between STOP and PLAY in ten editor states and on HELP.
 
 ### Pattern controls
 

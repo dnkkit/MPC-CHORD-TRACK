@@ -109,10 +109,10 @@ any notes already in the GRID at the same time as PRELISTEN.
    start. Double-press the hardware STOP button to stop PRELISTEN from
    any page. With PRELISTEN off, PLAY plays only the GRID.
 
-The plugin has its own loop length. If you select 16 bars in the plugin
-and loop eight bars on the MPC, you hear bars 9 through 16 of the
-selection on the second pass of the MPC loop. The editor stays on
-screen. Adjust chords, inversions and patterns by ear as you listen.
+Your chord progression has its own loop. When the MPC loop starts over,
+your chords keep going. If the selection is shorter than the MPC loop,
+the phrase repeats while the song continues. The editor stays on screen.
+Adjust chords, inversions and patterns by ear as you listen.
 Stop the MPC before using READ FROM TRACK or WRITE TO TRACK.
 
 READ AND WRITE ON ALL THREE EDITOR PAGES

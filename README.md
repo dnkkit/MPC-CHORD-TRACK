@@ -2,28 +2,25 @@
 
 **Pryonix • 2.0.0 • Standalone MPC XL and MPC Live III • MPC OS 3.11**
 
-## One progression. Thousands of ways to play it.
+## Your chords. A new groove with every turn.
 
-**MPC CHORD TRACK 2 turns your chord progression into a playable instrument.** Start with C, Em and Am on a piano. Choose **BASS & REPLY** and hear the right hand answer the bass. Switch to a synth and let those same three chords drive a pulsing arpeggio.
+**Turn your chord progression into a playable instrument.** Start with a few chords on a piano. Choose **BASS & REPLY** and hear the right hand answer the bass. Switch to a synth and let those same chords drive a pulsing arpeggio.
 
-The magic is in the encoder. With the MPC playing, press it to bring the part in on the next downbeat. Tap **TOP 500** and turn it to try a different rhythm while your drums, bass and vocals keep playing. You can change a chord, move the top voice or try another sound before you write a single note to GRID.
+The magic is in the encoder. With your song playing, press it to bring the selected phrase in on the next downbeat. Tap **ALL** and turn the encoder to try a different rhythm. Change a chord, move the top voice or try another sound while your drums, bass and vocals keep playing.
 
 [Installation](#installation) • [User guide](README.txt) • [Technical notes](DIRECT.md)
 
 **MPC CHORD TRACK 2.0.0 is awaiting release.** The source archive is for developers. The installer will appear in [Releases](https://github.com/dnkkit/MPC-CHORD-TRACK/releases) when available.
 
-![CHORDS editor with an eight-bar progression](CHORDS.png)
+![CHORDS editor showing a progression](CHORDS.png)
 
-## Try 16 bars of chords over an 8-bar loop
+## Your chord progression has its own loop
 
-1. Leave the plugin track empty in GRID. Loop eight bars of your song on the MPC and press PLAY.
-2. Write 16 bars of chords in the editor. On **PLAYING**, tap the first two sections and turn the encoder to extend the selection to the end. Press the encoder to start PRELISTEN.
-3. Listen as the MPC loop comes back around. Your drums start again at bar 1, but the chords carry on into **bar 9**.
-4. Tap **TOP 500** or **ALL** and turn the encoder. Try a sparse piano part under the vocal, then switch to **ARPEGGIO** and hear the same harmony as a sequence.
+**When the MPC loop starts over, your chords keep going.** A short drum loop can carry an entire verse. A short piano phrase can repeat over a longer vocal take. Both stay in time.
 
-Move the MPC loop to the chorus and try the same phrase there. When you hear the part you want, stop the transport and use **WRITE TO TRACK**.
+Leave the plugin track empty in GRID. Loop any part of your song on the MPC and press **PLAY**. On **PLAYING**, select the phrase you want to hear and press the encoder. PRELISTEN starts at the beginning of your selection on the next downbeat.
 
-**WRITE TO TRACK uses the bar numbers in the editor.** A chord at bar 32 goes to bar 32, wherever you auditioned it.
+Try the same phrase under the verse and the chorus. Change the rhythm or the voicing as you listen. When the part feels right, stop the transport and tap **WRITE TO TRACK**. The notes go to the positions you chose in the editor, wherever you auditioned them.
 
 ## Installation
 
@@ -47,7 +44,7 @@ The plugin sends MIDI. Your instrument supplies the sound. Reserve `User/Pryonix
 
 ![VOICINGS editor showing the lead note and octave choices](VOICINGS.png)
 
-**PLAYING** • Choose from 6,206 patterns across eight time signatures, including 4,539 in 4/4. Try each rhythm in five playing styles. Filter by the number of attacks in a bar, adjust dynamics, or split the bar into A and B. Switch off **LINK A-B** to give the two parts different rhythms. **SWOP A-B** exchanges them.
+**PLAYING** • Turn the encoder to audition rhythms in the current time signature. Switch playing styles to hear how the same rhythm changes with a different piano or synth part. Filter by the number of attacks in a bar, adjust dynamics, or split the bar into A and B. Switch off **LINK A-B** to give the two parts different rhythms. **SWOP A-B** exchanges them.
 
 ![PLAYING editor with a selected verse, pattern controls and the attack range](PLAYING.png)
 
