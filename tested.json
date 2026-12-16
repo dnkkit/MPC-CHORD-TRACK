@@ -1,14 +1,30 @@
 [
   {
+    "id": "mpc-chord-track-2",
     "version": "2.0.0",
     "device": "MPC Live III (Gen2)",
     "firmware": "3.11",
     "date": "2026-12-16"
   },
   {
+    "id": "mpc-chord-track-2",
     "version": "2.0.0",
     "device": "MPC XL (Gen2)",
     "firmware": "3.11",
     "date": "2026-12-16"
+  },
+  {
+    "id": "mpc-chord-track",
+    "version": "1.1.0",
+    "device": "MPC Live III (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "mpc-chord-track",
+    "version": "1.1.0",
+    "device": "MPC XL (Gen2)",
+    "firmware": "3.10.1",
+    "date": "2026-12-11"
   }
 ]

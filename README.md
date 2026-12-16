@@ -10,7 +10,7 @@ The magic is in the encoder. While your song plays, select a phrase on **PLAYING
 
 [Installation](#installation) • [User guide](README.txt) • [Technical notes](DIRECT.md)
 
-**MPC CHORD TRACK 2.0.0 is awaiting release.** The source archive is for developers. The installer will appear in [Releases](https://github.com/dnkkit/MPC-CHORD-TRACK/releases) when available.
+**[Download MPC CHORD TRACK 2.0.0 for MPC XL and Live III](https://github.com/dnkkit/MPC-CHORD-TRACK/releases/download/chord-track-2-v2.0.0/MPC-CHORD-TRACK-2.0.0-XL-LiveIII.zip)**
 
 ![CHORDS editor showing a progression](CHORDS.png)
 
@@ -33,6 +33,8 @@ Leave the plugin track empty in GRID. Loop any part of your song on the MPC and 
 Try the same phrase under the verse and the chorus. When it feels right, stop the transport and tap **WRITE TO TRACK**. The notes go to the positions you chose in the editor, wherever you auditioned them.
 
 ## Installation
+
+**Using Open MPC Plugin Manager?** After installing the plugin, copy the included `PryonixCTDirect` folder from the plugin folder to `User/MPC Documents/Devices/` on the internal drive. This manual step enables GRID transfers. Continue with step 2.
 
 1. Unzip `MPC-CHORD-TRACK-2.0.0-XL-LiveIII.zip`. Copy both folders to the internal **User** drive at the paths below.
 
