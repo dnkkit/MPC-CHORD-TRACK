@@ -1,0 +1,262 @@
+MPC CHORD TRACK 2.5
+Standalone MPC Gen 2  /  ARM64  /  MPC OS 3.11
+MPC Live III and MPC XL use the same installation package.
+
+BEFORE YOU INSTALL
+
+Save a copy of your project. Back up your previous plugin, controller
+and User/Pryonix CHORD TRACK folder. Keep your backups outside all
+VST2 Plugins folders. Use one instance of MPC CHORD TRACK per project.
+
+Move any personal files out of User/Pryonix CT before loading the
+plugin. The plugin clears this temporary transfer folder automatically.
+Keep User/Pryonix CHORD TRACK in place. It holds your saved collection.
+
+Upgrading from 1.1
+
+Version 2.5 uses the same plugin name and ID (PyKy) as 1.1. Keep only
+one installed copy. Move older copies out of VST2 Plugins on the internal
+drive, SD cards and USB drives. Renaming a folder leaves its ID unchanged.
+
+After installing, open a copy of your 1.1 project or preset. Its chords
+appear in the draft with HOLD, each sustained for its original length.
+Check the draft before using READ FROM TRACK, which replaces it. Set
+up MIDI routing again as described in step 3. Save under a new name.
+Version 1.1 cannot open a draft saved by 2.5.
+
+INSTALL THE PLUGIN AND CONTROLLER
+
+1. Unzip MPC-CHORD-TRACK-2.5-Gen2.zip. Copy the two product folders
+   into the matching locations on the same internal User drive.
+   Keep both folder names and paths exactly as shown below.
+
+   User/VST2 Plugins/Pryonix - VST - MPC CHORD TRACK
+   User/MPC Documents/Devices/PryonixCTDirect
+
+   Replace the whole MPC CHORD TRACK plugin folder when updating.
+   Keep the VST and Plugin Skins folders together with plugin.json
+   and version.xml. Install the supplied PryonixCTDirect controller
+   for READ and WRITE. Leave your other plugins, controllers and
+   user data in place.
+
+2. In Preferences > Enhancements, turn on Enable Enhancements,
+   External Plugin Support and Unverified Controller Scripts.
+   Power the MPC off and back on. Check for MPC CHORD TRACK v2.5
+   in the top right of the editor after you load the plugin.
+
+HEAR YOUR INSTRUMENT
+
+3. In ARRANGE, load MPC CHORD TRACK on an empty Plugin track. Load
+   a piano or another instrument on a second track. Return to the
+   MPC CHORD TRACK Plugin track and set all three routing controls.
+
+   MIDI input     CT PREVIEW (appears after loading the plugin)
+   Monitor        MERGE (required)
+   SEND TO        The track with your instrument
+
+   The plugin sends MIDI. Your instrument supplies the sound. If you
+   hear nothing, check all three routing settings on the Plugin track.
+   Press the encoder to hear the selected passage before writing it.
+   During PLAY, notes already in GRID can sound alongside the preview.
+   Stop the transport to hear the draft on its own.
+
+4. Open CHORD TRACK. Tap ? for a quick reminder and touch the reminder
+   to return. The HELP tab opens an illustrated guide with 18 chapters.
+   Tap INDEX to return to the topics or CHORD TRACK to resume editing.
+
+   READ FROM TRACK and WRITE TO TRACK should appear in the lower
+   corners. If HOLD ONLY appears there, see IF HOLD ONLY APPEARS below
+   before saving or writing. HOLD under a chord is its default setting.
+
+BUILD A PROGRESSION
+
+5. On CHORDS, tap the ruler to clear the selection. Turn the encoder
+   to line up the red cursor with the first chord. Tap ADD CHORD, then
+   choose a root and a chord type. The chord ends at the bar line or
+   the next chord, whichever comes first. Tap the active bass note to
+   switch it off. Tap OCTAVE or CHORD VEL. to cycle through the values.
+
+   Tap the ruler again and move to another empty position. Chords
+   added in empty space start in HOLD. Two adjacent HOLD blocks play
+   two separate attacks even when their chord names match.
+
+6. With one chord selected, open VOICING. With playback stopped, hold
+   an available position to hear it. Release to keep it on this chord.
+   The orange button shows your choice. SHOW KEYS lights the selected
+   notes at rest and follows the preview or incoming GRID notes during
+   playback. Switching the lights off leaves your inversion selected.
+
+7. Tap one chord on the track, then a neighbour to select a passage.
+   The selection follows you across CHORDS, VOICING and PLAYING.
+   With the encoder on the track, a single selection moves by one
+   chord per click. With several items selected, turn the encoder to
+   extend or shorten the selection from the right. A named block counts
+   as one item. The selection stops at a gap.
+
+   Press the encoder to loop from the first selected edge to the last.
+   The orange band on the ruler shows the loop. Pink shows the MPC
+   cycle. Tap the ruler to clear the selection and edit another chord
+   while the original range loops. Press again to stop. To hear a new
+   range, stop the loop, select the range and press again.
+
+   With the transport stopped, the loop starts immediately. During
+   PLAY, the preview waits for the next downbeat. Press the encoder
+   again to cancel the wait. Stopping the transport ends the preview.
+
+VOICE LEADING
+
+   Select two or more neighbouring chords and open VOICING. Tap a
+   note in the VOICE LEADING row to choose the highest note of the
+   opening chord. The pianist finds close right-hand positions across
+   the passage, including the return from the last chord to the first.
+   Press the encoder to listen. While the note is orange, turn the
+   encoder on VOICING to change register. The bass moves by octaves too.
+
+   The choice stays active when you switch pages with the same chords
+   selected. Tap the orange note again or change the selection to
+   restore your earlier voicings. Tapping the ruler also restores them.
+
+   To keep the result in a saved draft, save the project or a preset
+   while the note is orange. Reopening it recalls the new voicings
+   without the temporary selection. To commit them to GRID, use
+   WRITE TO TRACK while the choice is active. This replaces the whole
+   ARRANGE clip on the Plugin track. See step 13 before writing.
+
+CHOOSE A PERFORMANCE
+
+8. Select a passage and open PLAYING. Start with BAR and a style
+   such as BASS & REPLY or ARPEGGIO. Tap the centre of PATTERN.
+   Press the encoder to loop the selection. Turn the encoder or tap
+   the arrows to try different ways of playing the chords. Tap PATTERN
+   again to return the encoder to the track.
+
+   The part starts at the first selected edge and follows the chord
+   changes until the passage ends. The MPC supplies the tempo. SPEED
+   selects half, normal or double speed. VELOCITY, SPREAD and ACCENT
+   shape the dynamics.
+
+   Tap A to split the bar into two parts. LINK A-B starts on. With
+   the parts linked, changing the playing style, selection or mute
+   setting affects both parts. Tap the dark field beside the meter
+   to change the split. The numbers count eighth notes at normal speed.
+
+   Turn off LINK A-B to edit A and B independently. Tap the part you
+   want to change. SWOP A-B exchanges the two parts, including their
+   mute settings. Tap MUTE A/B to silence the selected part. Tap again
+   to bring it back. In BAR, MUTE A/B controls the whole bar.
+
+   Start with TOP for a short list. Tap the three-note symbol to find
+   triplet figures. MIN and MAX limit the number of attacks. To clear
+   the filters, choose BAR and ALL, switch the triplet filter off and
+   set MIN to 1 and MAX to 24. If NO MATCH appears, turning the encoder
+   leaves the current performance unchanged. Filters leave your saved
+   settings intact.
+
+9. To adjust a chord, select it on CHORDS. Tap EDIT START or EDIT END
+   and turn the encoder. Each click moves that edge by 30 ticks at
+   960 ticks per quarter note. An orange triangle and an outline on
+   the active button mark an exact eighth note. From there, 16 clicks
+   reach the next eighth and 32 reach the next quarter.
+
+   Extending an edge into another chord can cut that chord short.
+   Reversing the dial leaves a gap. Extend EDIT END past the last
+   note to hear the next repetition. Each click of MOVE shifts the
+   performance by one eighth across the chords you set up together.
+   Chord edges and HOLD notes stay in place.
+
+KEEP AND REUSE YOUR SETTINGS
+
+10. While you browse, NEW marks an unsaved performance. Tap PATTERN
+    again or clear the track selection to keep your last choice in
+    POOL. Select other chords, tap POOL and turn the encoder to reuse
+    a setup. The selected chords supply the pitches.
+
+    POOL starts with DELETE and HOLD, followed by the saved setups.
+    HOLD sustains each chord for its full length. Tapping POOL while
+    DELETE is displayed removes the selected chords.
+
+    Change one of several uses of a setup to make a variation. The
+    other uses keep the original. When you finish replacing its last
+    use, the old entry disappears. POOL 2 keeps its name even when
+    POOL 1 disappears. Save favourites in MY COLLECTION first.
+
+11. Select one chord with a saved performance. Tap NAME/MERGE on
+    PLAYING, type a name and tap OK. All uses of that performance in
+    the project share the name. Erase it with the left arrow and tap
+    OK to restore the number.
+
+    To group consecutive chords, select them together, tap NAME/MERGE,
+    give the passage a name and tap OK. Tap a chord in the named block
+    to select the whole passage. Clear the block name and tap OK to
+    separate the chords again. Their individual settings remain intact.
+
+MY COLLECTION
+
+12. On PLAYING, select a chord with a POOL setup. Open MY COLLECTION
+    and tap ADD. Each tap saves a separate card at the top, even if
+    the same setup is already there. The small number on the left
+    shows its position in the list. The larger label is the saved
+    name or POOL number.
+
+    The card keeps your playing style, BAR or A and B choices,
+    dynamics and speed. You can apply it to different chords in
+    another project. The search filters stay in the browser.
+
+    If your track loop is running, press the encoder to stop it first.
+    Tap a card and press the encoder to hear a full cycle on C major.
+    Turn the encoder to compare cards. Press again to stop. Use the
+    arrows to change pages of 24 cards. Each page fills from left to
+    right, with four cards per row.
+
+    Select a card and tap COMMENT. Type up to 24 characters. Tap OK
+    to save or CANCEL to leave the comment unchanged. DELETE followed
+    by SURE ? removes only the selected card and its comment.
+
+    To apply a card, select the destination chords before opening
+    MY COLLECTION. Choose the card and tap BACK. Tap the same button
+    again to confirm replacement. To leave without applying anything,
+    tap the highlighted card to deselect it and tap BACK.
+
+    Your collection lives in User/Pryonix CHORD TRACK/MyCollection-v2.dat.
+    If this file is absent, the plugin reads MyCollection.dat and keeps
+    that older file intact. Copy the settings folder separately when
+    moving your collection to another MPC.
+
+TRANSFER THE WHOLE ARRANGEMENT
+
+13. Save a copy of the project. Stop the transport and keep the MPC
+    CHORD TRACK Plugin track selected in ARRANGE. Check the sequence
+    and track before confirming either transfer.
+
+    WRITE TO TRACK replaces the entire ARRANGE clip on the selected
+    Plugin track, including events outside your selection and preview
+    loop. Tap WRITE TO TRACK, then SURE ?! on the same button. You can
+    write without reading first. Open GRID to edit individual notes.
+
+    READ FROM TRACK replaces the draft. Save any draft you want to
+    keep first. Tap READ FROM TRACK, then SURE ?! on the same button.
+    The plugin checks which pitches sound inside each chord. If the
+    notes no longer fit the original chord, a ? can appear on the
+    track. To replace those notes, select that block on CHORDS and
+    choose a root. Its boundaries stay in place.
+
+    Edits to timing or velocity alone in GRID can leave the set of
+    pitches unchanged. READ does not copy those edits into the draft.
+    Keep a backup before writing again if you want to preserve them.
+
+    Saving the MPC project or a plugin preset keeps the draft.
+    Only WRITE TO TRACK sends the draft to GRID.
+
+IF HOLD ONLY APPEARS
+
+Stop before saving or writing. Model unreadable means the plugin could
+not read the MPC model. MPC Gen2 required means it could not identify
+supported hardware. Bank load error or Bank data error indicates a
+problem loading the library. On a supported MPC, check the exact paths
+above, replace the complete plugin folder and restart the MPC.
+
+LICENSE
+
+You can record, publish and sell the music you make with the plugin.
+Keep the installation package intact when sharing it. See LICENSE.txt
+and THIRD-PARTY-NOTICES.txt.

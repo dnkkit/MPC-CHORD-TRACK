@@ -1,0 +1,38 @@
+Pryonix Freeware License
+MPC CHORD TRACK 2.5
+LicenseRef-Pryonix-MPC-Chord-Track-Freeware-2.5
+
+Copyright (c) 2026 Pryonix. All rights reserved.
+
+Using the plugin
+
+You may install and use this free, closed-source plugin on compatible
+standalone MPC hardware and make private backup copies.
+
+Making music
+
+You may use and edit the supplied patterns in your music. You may perform,
+record, publish, share and sell your music, including arrangements and MIDI
+projects that use those patterns as musical parts. Pryonix claims no rights
+in your own work, common musical ideas or material owned by others.
+
+Sharing the plugin
+
+You may share the complete, unmodified installation package free of
+charge for noncommercial distribution. Keep all files and notices intact.
+You may not sell the plugin, charge for access, include it in a paid
+bundle or distribute modified copies without the rights holder's permission.
+
+This permission does not cover separate redistribution of any Pryonix
+component or supplied material, in whole or in part, even after conversion
+or repackaging. For example, you may not offer the supplied patterns as
+reusable MIDI files, loops, collections or datasets, whether free or paid.
+
+Scope
+
+These terms cover the entire product to the extent that Pryonix controls
+the relevant rights. They do not change the terms of earlier releases.
+Third-party components retain their own licenses. See THIRD-PARTY-NOTICES.txt.
+
+The plugin is provided as is, without warranty to the extent allowed by
+law. Nothing in these terms limits rights that the law guarantees.
