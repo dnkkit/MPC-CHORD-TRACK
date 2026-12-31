@@ -2,15 +2,19 @@ MPC CHORD TRACK 2.5
 Standalone MPC Gen 2  /  ARM64  /  MPC OS 3.11
 MPC Live III and MPC XL use the same installation package.
 
-BEFORE YOU INSTALL
+Before you install
 
-Save a copy of your project. Back up your previous plugin, controller
-and User/Pryonix CHORD TRACK folder. Keep your backups outside all
-VST2 Plugins folders. Use one instance of MPC CHORD TRACK per project.
+Save a copy of your project. Back up your previous plugin and any
+custom edits to the controller files listed below. Keep your backups
+outside all VST2 Plugins folders. Use one instance of MPC CHORD TRACK
+per project.
 
-Move any personal files out of User/Pryonix CT before loading the
-plugin. The plugin clears this temporary transfer folder automatically.
-Keep User/Pryonix CHORD TRACK in place. It holds your saved collection.
+Keep User/Pryonix CHORD TRACK/ in place when updating. Back up your
+collection separately. The plugin uses User/Pryonix CHORD TRACK/Direct/
+for temporary track transfers. Leave that subfolder for the plugin.
+
+On startup the plugin removes the old User/Pryonix CT/ folder only
+if it is empty. Any files left in that folder stay in place.
 
 Upgrading from 1.1
 
@@ -24,31 +28,50 @@ Check the draft before using READ FROM TRACK, which replaces it. Set
 up MIDI routing again as described in step 3. Save under a new name.
 Version 1.1 cannot open a draft saved by 2.5.
 
-INSTALL THE PLUGIN AND CONTROLLER
+Install on the internal drive
 
-1. Unzip MPC-CHORD-TRACK-2.5-Gen2.zip. Copy the two product folders
-   into the matching locations on the same internal User drive.
-   Keep both folder names and paths exactly as shown below.
+1. Unzip MPC-CHORD-TRACK-2.5-Gen2.zip. Open VST2 Plugins in the
+   unpacked folder. Copy Pryonix - VST - MPC CHORD TRACK to the
+   internal User drive. Keep this exact path.
 
    User/VST2 Plugins/Pryonix - VST - MPC CHORD TRACK
-   User/MPC Documents/Devices/PryonixCTDirect
 
-   Replace the whole MPC CHORD TRACK plugin folder when updating.
-   Keep the VST and Plugin Skins folders together with plugin.json
-   and version.xml. Install the supplied PryonixCTDirect controller
-   for READ and WRITE. Leave your other plugins, controllers and
-   user data in place.
+   When updating, first move the previous plugin folder outside
+   VST2 Plugins. Copy the new folder in full. Keep VST, Plugin Skins,
+   plugin.json and version.xml together. VST includes the track reader.
 
-2. In Preferences > Enhancements, turn on Enable Enhancements,
-   External Plugin Support and Unverified Controller Scripts.
-   Power the MPC off and back on. Check for MPC CHORD TRACK v2.5
-   in the top right of the editor after you load the plugin.
+   Each time you load the plugin, it writes both controller files to
+   User/MPC Documents/Devices/PryonixCTDirect/ on the same drive.
 
-HEAR YOUR INSTRUMENT
+   PryonixCTDirect.lua
+   PryonixCTDirect.ini
+
+   The plugin creates the folder if needed and replaces both files
+   automatically, including any custom edits. Leave the other devices
+   in place. The plugin handles the controller installation for you.
+
+First use after installation or an update
+
+2. In Preferences > Enhancements, check that Enable Enhancements,
+   External Plugin Support and Unverified Controller Scripts are on.
+   Leave these settings on.
+
+   Start an empty project and load MPC CHORD TRACK on a Plugin track.
+   If you also installed MPC DRUM TRACK, load it on a separate track
+   in the same empty project.
+
+   Close the empty project without saving. Start a new project or
+   open your working project.
+
+   Loading each plugin on a track is enough. You can leave the editor
+   closed, skip READ FROM TRACK and WRITE TO TRACK, and keep the
+   MPC running.
+
+Hear your instrument
 
 3. In ARRANGE, load MPC CHORD TRACK on an empty Plugin track. Load
    a piano or another instrument on a second track. Return to the
-   MPC CHORD TRACK Plugin track and set all three routing controls.
+   Plugin track and set all three routing controls.
 
    MIDI input     CT PREVIEW (appears after loading the plugin)
    Monitor        MERGE (required)
@@ -65,10 +88,10 @@ HEAR YOUR INSTRUMENT
    Tap INDEX to return to the topics or CHORD TRACK to resume editing.
 
    READ FROM TRACK and WRITE TO TRACK should appear in the lower
-   corners. If HOLD ONLY appears there, see IF HOLD ONLY APPEARS below
+   corners. If HOLD ONLY appears there, see Troubleshooting below
    before saving or writing. HOLD under a chord is its default setting.
 
-BUILD A PROGRESSION
+Build a progression
 
 5. On CHORDS, tap the ruler to clear the selection. Turn the encoder
    to line up the red cursor with the first chord. Tap ADD CHORD, then
@@ -122,7 +145,7 @@ VOICE LEADING
    WRITE TO TRACK while the choice is active. This replaces the whole
    ARRANGE clip on the Plugin track. See step 13 before writing.
 
-CHOOSE A PERFORMANCE
+Choose a performance
 
 8. Select a passage and open PLAYING. Start with BAR and a style
    such as BASS & REPLY or ARPEGGIO. Tap the centre of PATTERN.
@@ -164,7 +187,7 @@ CHOOSE A PERFORMANCE
    performance by one eighth across the chords you set up together.
    Chord edges and HOLD notes stay in place.
 
-KEEP AND REUSE YOUR SETTINGS
+Keep and reuse your settings
 
 10. While you browse, NEW marks an unsaved performance. Tap PATTERN
     again or clear the track selection to keep your last choice in
@@ -217,12 +240,13 @@ MY COLLECTION
     again to confirm replacement. To leave without applying anything,
     tap the highlighted card to deselect it and tap BACK.
 
-    Your collection lives in User/Pryonix CHORD TRACK/MyCollection-v2.dat.
+    The first save creates User/Pryonix CHORD TRACK/ if needed and
+    stores your collection in MyCollection-v2.dat inside that folder.
     If this file is absent, the plugin reads MyCollection.dat and keeps
     that older file intact. Copy the settings folder separately when
     moving your collection to another MPC.
 
-TRANSFER THE WHOLE ARRANGEMENT
+Transfer the whole arrangement
 
 13. Save a copy of the project. Stop the transport and keep the MPC
     CHORD TRACK Plugin track selected in ARRANGE. Check the sequence
@@ -247,7 +271,18 @@ TRANSFER THE WHOLE ARRANGEMENT
     Saving the MPC project or a plugin preset keeps the draft.
     Only WRITE TO TRACK sends the draft to GRID.
 
-IF HOLD ONLY APPEARS
+Troubleshooting
+
+CHECK CONTROLLER
+
+If this message persists in the next project, save your work. Check
+that both controller files are in the folder listed in step 1 and
+that the internal drive has free space. In Preferences > Enhancements,
+switch Unverified Controller Scripts off and back on. This reloads
+all unverified controllers. If either file was missing, repeat step 2
+after checking the plugin path and free space.
+
+HOLD ONLY
 
 Stop before saving or writing. Model unreadable means the plugin could
 not read the MPC model. MPC Gen2 required means it could not identify
@@ -255,7 +290,7 @@ supported hardware. Bank load error or Bank data error indicates a
 problem loading the library. On a supported MPC, check the exact paths
 above, replace the complete plugin folder and restart the MPC.
 
-LICENSE
+License
 
 You can record, publish and sell the music you make with the plugin.
 Keep the installation package intact when sharing it. See LICENSE.txt
